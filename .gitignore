@@ -1,0 +1,18 @@
+# made on each robot, never shared
+workspace/
+workspace_model.json*
+workspace_check.png
+down_pose.json*
+demos/
+drop_demo.*
+surveys/
+runs/
+vlm_cache/
+
+# keys
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc

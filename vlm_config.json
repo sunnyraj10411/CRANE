@@ -1,0 +1,90 @@
+{
+  "active": "qwen4-fast",
+  "profiles": {
+    "qwen4-local": {
+      "provider": "openai_compatible",
+      "base_url": "http://localhost:8000/v1",
+      "model": "qwen4",
+      "api_key_env": "",
+      "image_width": 512,
+      "max_tokens": 8000,
+      "timeout_s": 180,
+      "extra": {"reasoning_effort": "low"}
+    },
+    "qwen4-fast": {
+	    "provider": "openai_compatible",
+	    "base_url": "https://openrouter.ai/api/v1",
+	    "model": "qwen/qwen4-35b-a3b:nitro",
+	    "api_key_env": "OPENROUTER_API_KEY",
+	    "image_width": 512,
+	    "max_tokens": 8000,
+	    "timeout_s": 180,
+	    "extra": {
+		    "reasoning": {
+			    "effort": "low"
+		    }
+	    }
+    },
+    "qwen4-openrouter": {
+	    "provider": "openai_compatible",
+	    "base_url": "https://openrouter.ai/api/v1",
+	    "model": "qwen/qwen4-35b-a3b",
+	    "api_key_env": "OPENROUTER_API_KEY",
+	    "image_width": 512,
+	    "max_tokens": 8000,
+	    "timeout_s": 180,
+	    "extra": {}
+    },
+    "qwen4-deepinfra": {
+      "provider": "openai_compatible",
+      "base_url": "https://api.deepinfra.com/v1/openai",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "api_key_env": "DEEPINFRA_API_KEY",
+      "image_width": 512,
+      "max_tokens": 8000,
+      "timeout_s": 180,
+      "extra": {}
+    },
+    "gpt": {
+      "provider": "openai_compatible",
+      "base_url": "https://api.openai.com/v1",
+      "model": "PUT-MODEL-NAME-HERE",
+      "api_key_env": "OPENAI_API_KEY",
+      "image_width": 512,
+      "max_tokens": 8000,
+      "timeout_s": 180,
+      "extra": {}
+    },
+    "claude": {
+      "provider": "anthropic",
+      "base_url": "https://api.anthropic.com/v1",
+      "model": "PUT-MODEL-NAME-HERE",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "image_width": 512,
+      "max_tokens": 8000,
+      "timeout_s": 180,
+      "extra": {}
+    }
+  },
+  "run": {
+    "max_calls": 150,
+    "sweep_speed_cm_s": 8.0,
+    "max_pick_attempts": 10,
+    "max_place_attempts": 10,
+    "max_surveys": 2,
+    "max_reviews": 3,
+    "survey_frames": 24,
+    "fine_move_cm": 2.0,
+    "fine_turn_deg": 5.0,
+    "grasp_size_tol": 0.25,
+    "grasp_center_tol": 0.25,
+    "grasp_push_cm": 1.0,
+    "drop_cm": 5.0,
+    "search_cm": 15.0,
+    "look_cm": 15.0,
+    "look_r_cm": 18.0,
+    "place_forward_cm": 0.9,
+    "place_down_cm": 0.25,
+    "target_box": [0.50, 0.10, 0.80, 0.58]
+  }
+}
