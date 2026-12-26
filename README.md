@@ -22,7 +22,7 @@ This is the code used for the paper. It is research code for one arm, not a fini
 
 - An SO-101 follower arm with a wrist camera. No leader arm is needed.
 - A Linux computer with Python and [LeRobot](https://github.com/huggingface/lerobot), including its
-  support for Feetech servos and for kinematics, plus `numpy` and `opencv-python`.
+  support for Feetech servos and for kinematics, plus `numpy`, `opencv-python` and `matplotlib`.
 - The SO-101 URDF file. Set its path in `translator.py` and `record_workspace.py` (`urdf` / `URDF`).
 - A VLM that accepts pictures: your own server with an OpenAI-compatible API, or a hosted one. The
   paper uses Qwen4-35B-A3B.
