@@ -3,6 +3,7 @@
 **Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object**
 
 Sunny Raj (Oakland University) and Sumit Kumar Jha (University of Florida)
+[Paper on arXiv](https://arxiv.org/abs/2612.42946)
 
 CRANE lets an off-the-shelf vision-language model (VLM) control a low-cost SO-101 robot arm. The
 model looks at the wrist camera and picks one action at a time. Ordinary code works out the joint
@@ -101,8 +102,12 @@ keep each request as a page you can open, and `--profile NAME` to use another mo
 
 ## Cite
 
-    @article{raj2026crane,
-      title  = {CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object},
-      author = {Raj, Sunny and Jha, Sumit Kumar},
-      year   = {2026}
+    @misc{raj2026crane,
+      title         = {{CRANE}: Training-Free Robot Manipulation with a {VLM} Agent, One Wrist Camera, and One Demonstration per Object},
+      author        = {Raj, Sunny and Jha, Sumit Kumar},
+      year          = {2026},
+      eprint        = {2612.42946},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.RO},
+      url           = {https://arxiv.org/abs/2612.42946}
     }
